@@ -3,7 +3,7 @@ entries:
   lxag_container_agent:
   - apiVersion: v2
     appVersion: 1.16.0
-    created: "2026-12-30T04:36:46.415453928Z"
+    created: "2026-12-30T04:36:53.622107251Z"
     description: A Helm chart for Kubernetes
     digest: b303474e0fb4e88a20bdc6d1aa045ad5c7078e26995b4a646307d4b4d58f8ee9
     name: lxag_container_agent
@@ -13,8 +13,18 @@ entries:
     version: 1.0.0
   qcs-sensor:
   - apiVersion: v2
+    appVersion: 1.46.0-0
+    created: "2026-12-30T04:36:53.669732407Z"
+    description: A Helm chart for Kubernetes
+    digest: bb1d9b08503d15a28674b4d33c8ea8f675d96318822f95aaddc036190fef49ab
+    name: qcs-sensor
+    type: application
+    urls:
+    - https://qualys.github.io/Qualys-Helm-Charts/qcs-sensor-1.25.0.tgz
+    version: 1.25.0
+  - apiVersion: v2
     appVersion: 1.45.3-0
-    created: "2026-12-30T04:36:46.462789383Z"
+    created: "2026-12-30T04:36:53.66825252Z"
     description: A Helm chart for Kubernetes
     digest: ba0d84d1b84b57f0114bdd4ab295d871e0cb5a8871b839ef0ae73a7c87a4b2b3
     name: qcs-sensor
@@ -24,7 +34,7 @@ entries:
     version: 1.24.2
   - apiVersion: v2
     appVersion: 1.45.1-0
-    created: "2026-12-30T04:36:46.46134907Z"
+    created: "2026-12-30T04:36:53.666740708Z"
     description: A Helm chart for Kubernetes
     digest: f9ca260bc537fbe762b76e8d27d560e814586d76c98adcf9303198ace60770af
     name: qcs-sensor
@@ -34,7 +44,7 @@ entries:
     version: 1.24.1
   - apiVersion: v2
     appVersion: 1.45.0-0
-    created: "2026-12-30T04:36:46.458042659Z"
+    created: "2026-12-30T04:36:53.663227147Z"
     dependencies:
     - name: common
       repository: file://../common
@@ -48,7 +58,7 @@ entries:
     version: 1.24.0
   - apiVersion: v2
     appVersion: 1.44.3-0
-    created: "2026-12-30T04:36:46.456396575Z"
+    created: "2026-12-30T04:36:53.661585156Z"
     description: A Helm chart for Kubernetes
     digest: 887afed59107d8971d24a7faf48c587077e7d6110b38307b0a7a4fe46c160cbd
     name: qcs-sensor
@@ -58,7 +68,7 @@ entries:
     version: 1.23.1
   - apiVersion: v2
     appVersion: 1.44.2-0
-    created: "2026-12-30T04:36:46.45503688Z"
+    created: "2026-12-30T04:36:53.66023607Z"
     description: A Helm chart for Kubernetes
     digest: 75467a315887a9bcaa5beca8bb84cc121f9fc761ba89ca5e2c1a8a84a5dafa6d
     name: qcs-sensor
@@ -68,7 +78,7 @@ entries:
     version: 1.23.0
   - apiVersion: v2
     appVersion: 1.43.1-0
-    created: "2026-12-30T04:36:46.453620843Z"
+    created: "2026-12-30T04:36:53.658870657Z"
     description: A Helm chart for Kubernetes
     digest: cc444e5255323b76c666206d10e2f1ca91e1ee9e5e372a4ce324c3cf30fe1403
     name: qcs-sensor
@@ -78,7 +88,7 @@ entries:
     version: 1.22.1
   - apiVersion: v2
     appVersion: 1.43.0-0
-    created: "2026-12-30T04:36:46.452283671Z"
+    created: "2026-12-30T04:36:53.657552371Z"
     description: A Helm chart for Kubernetes
     digest: 06bd379f5c796e5b69f6ec3e79304a46db4eebe0b8a15df1366d31eb2b833411
     name: qcs-sensor
@@ -88,7 +98,7 @@ entries:
     version: 1.22.0
   - apiVersion: v2
     appVersion: 1.42.1-0
-    created: "2026-12-30T04:36:46.450947142Z"
+    created: "2026-12-30T04:36:53.656242377Z"
     description: A Helm chart for Kubernetes
     digest: c6a42f43cae204bb0f8f156cb6275a16f2d75d7f30c19ed658661d81af0c94df
     name: qcs-sensor
@@ -98,7 +108,7 @@ entries:
     version: 1.21.0
   - apiVersion: v2
     appVersion: 1.41.2-0
-    created: "2026-12-30T04:36:46.449622039Z"
+    created: "2026-12-30T04:36:53.654916884Z"
     description: A Helm chart for Kubernetes
     digest: 2ad9d1aa218739ae909c48e2fe6cd25ae6369e86d165480bee9f3fb034ebbced
     name: qcs-sensor
@@ -108,7 +118,7 @@ entries:
     version: 1.20.1
   - apiVersion: v2
     appVersion: 1.41.0-0
-    created: "2026-12-30T04:36:46.448307037Z"
+    created: "2026-12-30T04:36:53.653512273Z"
     description: A Helm chart for Kubernetes
     digest: db821e5e386b63158b7cee02f8a374912ba7a7df4bf02160f8bb10804ab7700e
     name: qcs-sensor
@@ -118,7 +128,7 @@ entries:
     version: 1.20.0
   - apiVersion: v2
     appVersion: 1.40.1-0
-    created: "2026-12-30T04:36:46.446028606Z"
+    created: "2026-12-30T04:36:53.649149381Z"
     description: A Helm chart for Kubernetes
     digest: 1b23493f22c5493ca6a967a81a3d34923be73a897eb5be6d1c09956a612dd432
     name: qcs-sensor
@@ -128,7 +138,7 @@ entries:
     version: 1.19.0
   - apiVersion: v2
     appVersion: 1.39.0-1
-    created: "2026-12-30T04:36:46.443178374Z"
+    created: "2026-12-30T04:36:53.647803014Z"
     description: A Helm chart for Kubernetes
     digest: 4467b383e13c0d1bd7eb72fc94dd41f13aba447042c8e26626e44504533542b7
     name: qcs-sensor
@@ -138,7 +148,7 @@ entries:
     version: 1.18.1
   - apiVersion: v2
     appVersion: 1.39.0-1
-    created: "2026-12-30T04:36:46.44167623Z"
+    created: "2026-12-30T04:36:53.646494019Z"
     description: A Helm chart for Kubernetes
     digest: 6379cfd51b2fa5eb550278950bdea48ae3dc3840864d17c156b9b93eb10a50c9
     name: qcs-sensor
@@ -148,7 +158,7 @@ entries:
     version: 1.18.0
   - apiVersion: v2
     appVersion: 1.38.0-1
-    created: "2026-12-30T04:36:46.440387996Z"
+    created: "2026-12-30T04:36:53.645146545Z"
     dependencies:
     - name: common
       repository: file://../common
@@ -162,7 +172,7 @@ entries:
     version: 1.17.0
   - apiVersion: v2
     appVersion: 1.37.0-0
-    created: "2026-12-30T04:36:46.438488282Z"
+    created: "2026-12-30T04:36:53.64357083Z"
     dependencies:
     - name: common
       repository: file://../common
@@ -176,7 +186,7 @@ entries:
     version: 1.16.0
   - apiVersion: v2
     appVersion: 1.36.1-0
-    created: "2026-12-30T04:36:46.437143103Z"
+    created: "2026-12-30T04:36:53.642230552Z"
     dependencies:
     - name: common
       repository: file://../common
@@ -190,7 +200,7 @@ entries:
     version: 1.15.1
   - apiVersion: v2
     appVersion: 1.36.1-0
-    created: "2026-12-30T04:36:46.435806889Z"
+    created: "2026-12-30T04:36:53.640837652Z"
     dependencies:
     - name: common
       repository: file://../common
@@ -204,7 +214,7 @@ entries:
     version: 1.15.0
   - apiVersion: v2
     appVersion: 1.35.0-0
-    created: "2026-12-30T04:36:46.43446683Z"
+    created: "2026-12-30T04:36:53.63948853Z"
     dependencies:
     - name: common
       repository: file://../common
@@ -218,7 +228,7 @@ entries:
     version: 1.14.0
   - apiVersion: v2
     appVersion: 1.34.3-0
-    created: "2026-12-30T04:36:46.433108853Z"
+    created: "2026-12-30T04:36:53.638132221Z"
     dependencies:
     - name: common
       repository: file://../common
@@ -232,7 +242,7 @@ entries:
     version: 1.13.2
   - apiVersion: v2
     appVersion: 1.34.1-1
-    created: "2026-12-30T04:36:46.431755818Z"
+    created: "2026-12-30T04:36:53.636803569Z"
     dependencies:
     - name: common
       repository: file://../common
@@ -246,7 +256,7 @@ entries:
     version: 1.13.1
   - apiVersion: v2
     appVersion: 1.34.1-0
-    created: "2026-12-30T04:36:46.430424246Z"
+    created: "2026-12-30T04:36:53.635493956Z"
     dependencies:
     - name: common
       repository: file://../common
@@ -260,7 +270,7 @@ entries:
     version: 1.13.0
   - apiVersion: v2
     appVersion: 1.33.2-0
-    created: "2026-12-30T04:36:46.42908725Z"
+    created: "2026-12-30T04:36:53.632737226Z"
     dependencies:
     - name: common
       repository: file://../common
@@ -274,7 +284,7 @@ entries:
     version: 1.12.2
   - apiVersion: v2
     appVersion: 1.33.0-0
-    created: "2026-12-30T04:36:46.427702767Z"
+    created: "2026-12-30T04:36:53.631544939Z"
     dependencies:
     - name: common
       repository: file://../common
@@ -288,7 +298,7 @@ entries:
     version: 1.12.1
   - apiVersion: v2
     appVersion: 1.33.0-0
-    created: "2026-12-30T04:36:46.42616968Z"
+    created: "2026-12-30T04:36:53.630315545Z"
     dependencies:
     - name: common
       repository: file://../common
@@ -302,7 +312,7 @@ entries:
     version: 1.12.0
   - apiVersion: v2
     appVersion: 1.32.2-0
-    created: "2026-12-30T04:36:46.423379135Z"
+    created: "2026-12-30T04:36:53.628561938Z"
     description: A Helm chart for Kubernetes
     digest: c65398a25af47369b5174a885e9240676f5740a33a70f9b10c7e839773518b02
     name: qcs-sensor
@@ -312,7 +322,7 @@ entries:
     version: 1.11.1
   - apiVersion: v2
     appVersion: 1.32.0-0
-    created: "2026-12-30T04:36:46.422308398Z"
+    created: "2026-12-30T04:36:53.627543712Z"
     description: A Helm chart for Kubernetes
     digest: 82f6e7c8ecd90109f42aa1074bb5c7bff4a23098df00f70a59e6e61c94fc0740
     name: qcs-sensor
@@ -322,7 +332,7 @@ entries:
     version: 1.11.0
   - apiVersion: v2
     appVersion: 1.31.2-0
-    created: "2026-12-30T04:36:46.421242695Z"
+    created: "2026-12-30T04:36:53.626507012Z"
     description: A Helm chart for Kubernetes
     digest: 1b542747630d5b6baa4e9b468f3501fc205ac3e57693219047ff66ad84c51fdc
     name: qcs-sensor
@@ -332,7 +342,7 @@ entries:
     version: 1.10.1
   - apiVersion: v2
     appVersion: 1.31.0-0
-    created: "2026-12-30T04:36:46.42013359Z"
+    created: "2026-12-30T04:36:53.625469234Z"
     description: A Helm chart for Kubernetes
     digest: b05f293f6c111523560144c8a4e9313ee052df0b600d01d706a6360209c5f43a
     name: qcs-sensor
@@ -342,7 +352,7 @@ entries:
     version: 1.10.0
   - apiVersion: v2
     appVersion: 1.30.0-0
-    created: "2026-12-30T04:36:46.469624042Z"
+    created: "2026-12-30T04:36:53.676576943Z"
     description: A Helm chart for Kubernetes
     digest: 84b9ae9b6e1e9db7e5b1052734a8834c060ac7d6200018da0982d202f43128e9
     name: qcs-sensor
@@ -352,7 +362,7 @@ entries:
     version: 1.9.0
   - apiVersion: v2
     appVersion: 1.29.0-0
-    created: "2026-12-30T04:36:46.468617191Z"
+    created: "2026-12-30T04:36:53.675562969Z"
     description: A Helm chart for Kubernetes
     digest: 3511cf34f8c1c97ed229674742c0882f97d82f18c0772ba94e514547c076a961
     name: qcs-sensor
@@ -362,7 +372,7 @@ entries:
     version: 1.8.0
   - apiVersion: v2
     appVersion: 1.28.0-0
-    created: "2026-12-30T04:36:46.467647161Z"
+    created: "2026-12-30T04:36:53.674583148Z"
     description: A Helm chart for Kubernetes
     digest: 720b55ced11cf2cbfd4f15676e19b1b59ba3dc520051c030d73844c2491ca17c
     name: qcs-sensor
@@ -372,7 +382,7 @@ entries:
     version: 1.7.0
   - apiVersion: v2
     appVersion: 1.27.0-0
-    created: "2026-12-30T04:36:46.46666939Z"
+    created: "2026-12-30T04:36:53.673592283Z"
     description: A Helm chart for Kubernetes
     digest: 3d8c390a0d1fd032dec33b9d0704b7952b1ed0284dc34d690d601ee732e00d46
     name: qcs-sensor
@@ -382,7 +392,7 @@ entries:
     version: 1.6.0
   - apiVersion: v2
     appVersion: 1.26.0-0
-    created: "2026-12-30T04:36:46.465692825Z"
+    created: "2026-12-30T04:36:53.672622754Z"
     description: A Helm chart for Kubernetes
     digest: 089c7b52f5f1e4465926f9ed892115e1d3279b1f36e4fe52248bc26d183a4281
     name: qcs-sensor
@@ -392,7 +402,7 @@ entries:
     version: 1.5.0
   - apiVersion: v2
     appVersion: 1.25.0-0
-    created: "2026-12-30T04:36:46.46472639Z"
+    created: "2026-12-30T04:36:53.671668401Z"
     description: A Helm chart for Kubernetes
     digest: 4c83c0c425b22e43432c981a78687f39d7942f8081893ed6e6be66fba08dc684
     name: qcs-sensor
@@ -402,7 +412,7 @@ entries:
     version: 1.4.0
   - apiVersion: v2
     appVersion: 1.24.0-1
-    created: "2026-12-30T04:36:46.463762336Z"
+    created: "2026-12-30T04:36:53.670700823Z"
     description: A Helm chart for Kubernetes
     digest: bee2a11ae0eb7da36aa533736e37be0bce52f25bc164357ed2c6de8248b46e6e
     name: qcs-sensor
@@ -412,7 +422,7 @@ entries:
     version: 1.3.0
   - apiVersion: v2
     appVersion: 1.22.0-0
-    created: "2026-12-30T04:36:46.446996328Z"
+    created: "2026-12-30T04:36:53.652207043Z"
     description: A Helm chart for Kubernetes
     digest: c9e41f513ba0861415f3d5a8e87eefc0bd1a754e2636450f4fcc24928ccc509f
     name: qcs-sensor
@@ -422,7 +432,7 @@ entries:
     version: 1.2.0
   - apiVersion: v2
     appVersion: 1.21.0-0
-    created: "2026-12-30T04:36:46.417818808Z"
+    created: "2026-12-30T04:36:53.624439438Z"
     description: A Helm chart for Kubernetes
     digest: 6b1c8c918777be8cf7985ceba7b691a4e24769ef343ee844408ef3cc0f2fce3c
     name: qcs-sensor
@@ -432,7 +442,7 @@ entries:
     version: 1.1.0
   - apiVersion: v2
     appVersion: 1.19.2-0
-    created: "2026-12-30T04:36:46.416792313Z"
+    created: "2026-12-30T04:36:53.623456543Z"
     description: A Helm chart for Kubernetes
     digest: ed55fb8391e54edcaec93fe4f6ba83016398adec34fd6e199a89df1a7160e4fd
     name: qcs-sensor
@@ -443,7 +453,7 @@ entries:
   qualys-scanner:
   - apiVersion: v1
     appVersion: 5.3.1-2
-    created: "2026-12-30T04:36:46.480761929Z"
+    created: "2026-12-30T04:36:53.687988057Z"
     description: Harbor scanner adapter for QScanner
     digest: 6d4bd53b7b8330478e5296a674ccc400d89225ae735832dd4ee270541e639af7
     keywords:
@@ -457,7 +467,7 @@ entries:
     version: 3.1.1
   - apiVersion: v1
     appVersion: 5.3.0-2
-    created: "2026-12-30T04:36:46.479659637Z"
+    created: "2026-12-30T04:36:53.686871652Z"
     description: Harbor scanner adapter for QScanner
     digest: 566e850e8fdab74528e7452d5be9f7d3cc6f772d32744ac61dea2a118c524541
     keywords:
@@ -471,7 +481,7 @@ entries:
     version: 3.1.0
   - apiVersion: v1
     appVersion: 5.2.0-3
-    created: "2026-12-30T04:36:46.478567508Z"
+    created: "2026-12-30T04:36:53.685792727Z"
     description: Harbor scanner adapter for QScanner
     digest: 5938def06d381f8cc5a1cdd8d134f4ee914eee25c15fc87b9b4556ad38060fa9
     keywords:
@@ -485,7 +495,7 @@ entries:
     version: 3.0.1
   - apiVersion: v1
     appVersion: 5.2.0-3
-    created: "2026-12-30T04:36:46.477473081Z"
+    created: "2026-12-30T04:36:53.684717326Z"
     description: Harbor scanner adapter for QScanner
     digest: 7b348e211d8a895c269b9496a3bf813745ec7209b2cd847ec1b1708a5eeb74b2
     keywords:
@@ -499,7 +509,7 @@ entries:
     version: 3.0.0
   - apiVersion: v1
     appVersion: 5.1.0-5
-    created: "2026-12-30T04:36:46.476366515Z"
+    created: "2026-12-30T04:36:53.683624003Z"
     description: Harbor scanner adapter for QScanner
     digest: 50fea3b34b005fb09dd797a22a32f1a7f89c041fbd14b44fc040e699fac2658f
     keywords:
@@ -513,7 +523,7 @@ entries:
     version: 2.1.0
   - apiVersion: v1
     appVersion: 5.0.0-3
-    created: "2026-12-30T04:36:46.474670967Z"
+    created: "2026-12-30T04:36:53.682758709Z"
     description: Harbor scanner adapter for QScanner
     digest: be21d6fca9237a2ed8754c7f4e50367d56d31eca39d8c30bf946d630536b80a1
     keywords:
@@ -527,7 +537,7 @@ entries:
     version: 2.0.0
   - apiVersion: v1
     appVersion: 4.8.0-3
-    created: "2026-12-30T04:36:46.473803107Z"
+    created: "2026-12-30T04:36:53.68186866Z"
     description: Harbor scanner adapter for QScanner
     digest: cf4c33431fe7e65278d01632079cc678c76a8dd564175c8590a7bab69127ecaa
     keywords:
@@ -541,7 +551,7 @@ entries:
     version: 1.4.0
   - apiVersion: v1
     appVersion: 4.7.0-1
-    created: "2026-12-30T04:36:46.472856126Z"
+    created: "2026-12-30T04:36:53.680855887Z"
     description: Harbor scanner adapter for QScanner
     digest: 8e400f1093df051f2b7c4a107ab667fc9db2362f5462f8ef9d06877abfc2d8d5
     keywords:
@@ -555,7 +565,7 @@ entries:
     version: 1.3.0
   - apiVersion: v1
     appVersion: 4.6.0-4
-    created: "2026-12-30T04:36:46.472035437Z"
+    created: "2026-12-30T04:36:53.679042885Z"
     description: Harbor scanner adapter for QScanner
     digest: 4a6a61c5548cc6358aa5dc0dc0d6bcff524be3977ce8d8c6a78ed10878f16034
     keywords:
@@ -569,7 +579,7 @@ entries:
     version: 1.2.0
   - apiVersion: v1
     appVersion: 4.5.0-2
-    created: "2026-12-30T04:36:46.471222699Z"
+    created: "2026-12-30T04:36:53.678202783Z"
     description: Harbor scanner adapter for QScanner
     digest: 0100efaba308e61f063be96dad649b565d558076e1425a52fccd26860b3366ec
     keywords:
@@ -583,7 +593,7 @@ entries:
     version: 1.1.0
   - apiVersion: v1
     appVersion: 4.4.0-3
-    created: "2026-12-30T04:36:46.470426723Z"
+    created: "2026-12-30T04:36:53.677371057Z"
     description: Harbor scanner adapter for QScanner
     digest: 7ea564c546fb717c0d4a6a75368f15429474708a57dedf7b52b91ac6d1bfc563
     keywords:
@@ -597,7 +607,7 @@ entries:
     version: 1.0.0
   qualys-tc:
   - apiVersion: v2
-    created: "2026-12-30T04:36:46.603852798Z"
+    created: "2026-12-30T04:36:53.804417722Z"
     dependencies:
     - alias: clusterSensor
       condition: clusterSensor.enabled
@@ -630,7 +640,7 @@ entries:
     - https://qualys.github.io/Qualys-Helm-Charts/qualys-tc-2.12.0.tgz
     version: 2.12.0
   - apiVersion: v2
-    created: "2026-12-30T04:36:46.592939185Z"
+    created: "2026-12-30T04:36:53.795236215Z"
     dependencies:
     - alias: clusterSensor
       condition: clusterSensor.enabled
@@ -663,7 +673,7 @@ entries:
     - https://qualys.github.io/Qualys-Helm-Charts/qualys-tc-2.11.3.tgz
     version: 2.11.3
   - apiVersion: v2
-    created: "2026-12-30T04:36:46.585586012Z"
+    created: "2026-12-30T04:36:53.78785Z"
     dependencies:
     - alias: clusterSensor
       condition: clusterSensor.enabled
@@ -696,7 +706,7 @@ entries:
     - https://qualys.github.io/Qualys-Helm-Charts/qualys-tc-2.11.2.tgz
     version: 2.11.2
   - apiVersion: v2
-    created: "2026-12-30T04:36:46.573267359Z"
+    created: "2026-12-30T04:36:53.779066594Z"
     dependencies:
     - alias: clusterSensor
       condition: clusterSensor.enabled
@@ -729,7 +739,7 @@ entries:
     - https://qualys.github.io/Qualys-Helm-Charts/qualys-tc-2.11.1.tgz
     version: 2.11.1
   - apiVersion: v2
-    created: "2026-12-30T04:36:46.563389167Z"
+    created: "2026-12-30T04:36:53.771343059Z"
     dependencies:
     - alias: clusterSensor
       condition: clusterSensor.enabled
@@ -762,7 +772,7 @@ entries:
     - https://qualys.github.io/Qualys-Helm-Charts/qualys-tc-2.11.0.tgz
     version: 2.11.0
   - apiVersion: v2
-    created: "2026-12-30T04:36:46.555779299Z"
+    created: "2026-12-30T04:36:53.76153252Z"
     dependencies:
     - alias: clusterSensor
       condition: clusterSensor.enabled
@@ -795,7 +805,7 @@ entries:
     - https://qualys.github.io/Qualys-Helm-Charts/qualys-tc-2.10.1.tgz
     version: 2.10.1
   - apiVersion: v2
-    created: "2026-12-30T04:36:46.546123755Z"
+    created: "2026-12-30T04:36:53.752230876Z"
     dependencies:
     - alias: clusterSensor
       condition: clusterSensor.enabled
@@ -828,7 +838,7 @@ entries:
     - https://qualys.github.io/Qualys-Helm-Charts/qualys-tc-2.10.0.tgz
     version: 2.10.0
   - apiVersion: v2
-    created: "2026-12-30T04:36:46.730162466Z"
+    created: "2026-12-30T04:36:53.906747139Z"
     dependencies:
     - alias: clusterSensor
       condition: clusterSensor.enabled
@@ -861,7 +871,7 @@ entries:
     - https://qualys.github.io/Qualys-Helm-Charts/qualys-tc-2.9.1.tgz
     version: 2.9.1
   - apiVersion: v2
-    created: "2026-12-30T04:36:46.72119781Z"
+    created: "2026-12-30T04:36:53.900939988Z"
     dependencies:
     - alias: clusterSensor
       condition: clusterSensor.enabled
@@ -894,7 +904,7 @@ entries:
     - https://qualys.github.io/Qualys-Helm-Charts/qualys-tc-2.9.0.tgz
     version: 2.9.0
   - apiVersion: v2
-    created: "2026-12-30T04:36:46.71056793Z"
+    created: "2026-12-30T04:36:53.893060547Z"
     dependencies:
     - alias: clusterSensor
       condition: clusterSensor.enabled
@@ -927,7 +937,7 @@ entries:
     - https://qualys.github.io/Qualys-Helm-Charts/qualys-tc-2.8.0.tgz
     version: 2.8.0
   - apiVersion: v2
-    created: "2026-12-30T04:36:46.704562422Z"
+    created: "2026-12-30T04:36:53.885194115Z"
     dependencies:
     - alias: clusterSensor
       condition: clusterSensor.enabled
@@ -960,7 +970,7 @@ entries:
     - https://qualys.github.io/Qualys-Helm-Charts/qualys-tc-2.7.1.tgz
     version: 2.7.1
   - apiVersion: v2
-    created: "2026-12-30T04:36:46.692379841Z"
+    created: "2026-12-30T04:36:53.879341742Z"
     dependencies:
     - alias: clusterSensor
       condition: clusterSensor.enabled
@@ -993,7 +1003,7 @@ entries:
     - https://qualys.github.io/Qualys-Helm-Charts/qualys-tc-2.7.0.tgz
     version: 2.7.0
   - apiVersion: v2
-    created: "2026-12-30T04:36:46.68238743Z"
+    created: "2026-12-30T04:36:53.873415808Z"
     dependencies:
     - alias: clusterSensor
       condition: clusterSensor.enabled
@@ -1026,7 +1036,7 @@ entries:
     - https://qualys.github.io/Qualys-Helm-Charts/qualys-tc-2.6.1.tgz
     version: 2.6.1
   - apiVersion: v2
-    created: "2026-12-30T04:36:46.67252381Z"
+    created: "2026-12-30T04:36:53.865627406Z"
     dependencies:
     - alias: clusterSensor
       condition: clusterSensor.enabled
@@ -1059,7 +1069,7 @@ entries:
     - https://qualys.github.io/Qualys-Helm-Charts/qualys-tc-2.6.0.tgz
     version: 2.6.0
   - apiVersion: v2
-    created: "2026-12-30T04:36:46.661664911Z"
+    created: "2026-12-30T04:36:53.860174374Z"
     dependencies:
     - alias: clusterSensor
       condition: clusterSensor.enabled
@@ -1092,7 +1102,7 @@ entries:
     - https://qualys.github.io/Qualys-Helm-Charts/qualys-tc-2.5.1.tgz
     version: 2.5.1
   - apiVersion: v2
-    created: "2026-12-30T04:36:46.65588906Z"
+    created: "2026-12-30T04:36:53.851325764Z"
     dependencies:
     - alias: clusterSensor
       condition: clusterSensor.enabled
@@ -1125,7 +1135,7 @@ entries:
     - https://qualys.github.io/Qualys-Helm-Charts/qualys-tc-2.5.0.tgz
     version: 2.5.0
   - apiVersion: v2
-    created: "2026-12-30T04:36:46.648745792Z"
+    created: "2026-12-30T04:36:53.84402436Z"
     dependencies:
     - alias: clusterSensor
       condition: clusterSensor.enabled
@@ -1155,7 +1165,7 @@ entries:
     - https://qualys.github.io/Qualys-Helm-Charts/qualys-tc-2.4.1.tgz
     version: 2.4.1
   - apiVersion: v2
-    created: "2026-12-30T04:36:46.64304574Z"
+    created: "2026-12-30T04:36:53.837976387Z"
     dependencies:
     - alias: clusterSensor
       condition: clusterSensor.enabled
@@ -1185,7 +1195,7 @@ entries:
     - https://qualys.github.io/Qualys-Helm-Charts/qualys-tc-2.4.0.tgz
     version: 2.4.0
   - apiVersion: v2
-    created: "2026-12-30T04:36:46.633084978Z"
+    created: "2026-12-30T04:36:53.832463149Z"
     dependencies:
     - alias: clusterSensor
       condition: clusterSensor.enabled
@@ -1215,7 +1225,7 @@ entries:
     - https://qualys.github.io/Qualys-Helm-Charts/qualys-tc-2.3.2.tgz
     version: 2.3.2
   - apiVersion: v2
-    created: "2026-12-30T04:36:46.62763316Z"
+    created: "2026-12-30T04:36:53.826045083Z"
     dependencies:
     - alias: clusterSensor
       condition: clusterSensor.enabled
@@ -1245,7 +1255,7 @@ entries:
     - https://qualys.github.io/Qualys-Helm-Charts/qualys-tc-2.3.1.tgz
     version: 2.3.1
   - apiVersion: v2
-    created: "2026-12-30T04:36:46.622534378Z"
+    created: "2026-12-30T04:36:53.82101721Z"
     dependencies:
     - alias: clusterSensor
       condition: clusterSensor.enabled
@@ -1275,7 +1285,7 @@ entries:
     - https://qualys.github.io/Qualys-Helm-Charts/qualys-tc-2.3.0.tgz
     version: 2.3.0
   - apiVersion: v2
-    created: "2026-12-30T04:36:46.614603538Z"
+    created: "2026-12-30T04:36:53.814541398Z"
     dependencies:
     - alias: clusterSensor
       condition: clusterSensor.enabled
@@ -1305,7 +1315,7 @@ entries:
     - https://qualys.github.io/Qualys-Helm-Charts/qualys-tc-2.2.1.tgz
     version: 2.2.1
   - apiVersion: v2
-    created: "2026-12-30T04:36:46.609059793Z"
+    created: "2026-12-30T04:36:53.809442572Z"
     dependencies:
     - alias: clusterSensor
       condition: clusterSensor.enabled
@@ -1335,7 +1345,7 @@ entries:
     - https://qualys.github.io/Qualys-Helm-Charts/qualys-tc-2.2.0.tgz
     version: 2.2.0
   - apiVersion: v2
-    created: "2026-12-30T04:36:46.539161757Z"
+    created: "2026-12-30T04:36:53.745020195Z"
     dependencies:
     - alias: clusterSensor
       condition: clusterSensor.enabled
@@ -1365,7 +1375,7 @@ entries:
     - https://qualys.github.io/Qualys-Helm-Charts/qualys-tc-2.1.1.tgz
     version: 2.1.1
   - apiVersion: v2
-    created: "2026-12-30T04:36:46.531346459Z"
+    created: "2026-12-30T04:36:53.739257336Z"
     dependencies:
     - alias: clusterSensor
       condition: clusterSensor.enabled
@@ -1395,7 +1405,7 @@ entries:
     - https://qualys.github.io/Qualys-Helm-Charts/qualys-tc-2.1.0.tgz
     version: 2.1.0
   - apiVersion: v2
-    created: "2026-12-30T04:36:46.526362003Z"
+    created: "2026-12-30T04:36:53.73420544Z"
     dependencies:
     - alias: clusterSensor
       condition: clusterSensor.enabled
@@ -1425,7 +1435,7 @@ entries:
     - https://qualys.github.io/Qualys-Helm-Charts/qualys-tc-2.0.4.tgz
     version: 2.0.4
   - apiVersion: v2
-    created: "2026-12-30T04:36:46.521575286Z"
+    created: "2026-12-30T04:36:53.729388924Z"
     dependencies:
     - alias: clusterSensor
       condition: clusterSensor.enabled
@@ -1455,7 +1465,7 @@ entries:
     - https://qualys.github.io/Qualys-Helm-Charts/qualys-tc-2.0.3.tgz
     version: 2.0.3
   - apiVersion: v2
-    created: "2026-12-30T04:36:46.515614615Z"
+    created: "2026-12-30T04:36:53.723166405Z"
     dependencies:
     - alias: clusterSensor
       condition: clusterSensor.enabled
@@ -1485,7 +1495,7 @@ entries:
     - https://qualys.github.io/Qualys-Helm-Charts/qualys-tc-2.0.2.tgz
     version: 2.0.2
   - apiVersion: v2
-    created: "2026-12-30T04:36:46.51069346Z"
+    created: "2026-12-30T04:36:53.718460307Z"
     dependencies:
     - alias: clusterSensor
       condition: clusterSensor.enabled
@@ -1515,7 +1525,7 @@ entries:
     - https://qualys.github.io/Qualys-Helm-Charts/qualys-tc-2.0.1.tgz
     version: 2.0.1
   - apiVersion: v2
-    created: "2026-12-30T04:36:46.5050279Z"
+    created: "2026-12-30T04:36:53.713715268Z"
     dependencies:
     - alias: clusterSensor
       condition: clusterSensor.enabled
@@ -1545,7 +1555,7 @@ entries:
     - https://qualys.github.io/Qualys-Helm-Charts/qualys-tc-2.0.0.tgz
     version: 2.0.0
   - apiVersion: v2
-    created: "2026-12-30T04:36:46.500282781Z"
+    created: "2026-12-30T04:36:53.707503302Z"
     dependencies:
     - alias: clusterSensor
       condition: clusterSensor.enabled
@@ -1570,7 +1580,7 @@ entries:
     - https://qualys.github.io/Qualys-Helm-Charts/qualys-tc-1.0.4.tgz
     version: 1.0.4
   - apiVersion: v2
-    created: "2026-12-30T04:36:46.496596168Z"
+    created: "2026-12-30T04:36:53.703694548Z"
     dependencies:
     - alias: clusterSensor
       condition: clusterSensor.enabled
@@ -1595,7 +1605,7 @@ entries:
     - https://qualys.github.io/Qualys-Helm-Charts/qualys-tc-1.0.3.tgz
     version: 1.0.3
   - apiVersion: v2
-    created: "2026-12-30T04:36:46.492936002Z"
+    created: "2026-12-30T04:36:53.700048073Z"
     dependencies:
     - alias: clusterSensor
       condition: clusterSensor.enabled
@@ -1620,7 +1630,7 @@ entries:
     - https://qualys.github.io/Qualys-Helm-Charts/qualys-tc-1.0.2.tgz
     version: 1.0.2
   - apiVersion: v2
-    created: "2026-12-30T04:36:46.488322403Z"
+    created: "2026-12-30T04:36:53.695490806Z"
     dependencies:
     - alias: clusterSensor
       condition: clusterSensor.enabled
@@ -1645,7 +1655,7 @@ entries:
     - https://qualys.github.io/Qualys-Helm-Charts/qualys-tc-1.0.1.tgz
     version: 1.0.1
   - apiVersion: v2
-    created: "2026-12-30T04:36:46.484618284Z"
+    created: "2026-12-30T04:36:53.691790804Z"
     dependencies:
     - alias: clusterSensor
       condition: clusterSensor.enabled
@@ -1669,4 +1679,4 @@ entries:
     urls:
     - https://qualys.github.io/Qualys-Helm-Charts/qualys-tc-1.0.0.tgz
     version: 1.0.0
-generated: "2026-12-30T04:36:46.414354421Z"
+generated: "2026-12-30T04:36:53.621103398Z"
